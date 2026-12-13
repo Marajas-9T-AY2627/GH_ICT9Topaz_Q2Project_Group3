@@ -1,12 +1,48 @@
-.casa {
-    width: 100%;
-    text-align: center;
-    height: 10;
+body {
+    background-image: url(Background.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
 }
 
-.primary {
+/* Courses */
+.casa, .primary, .intermediate, .junior, .senior {
     width: 100%;
-    text-align: center;
-    height: 10;
+    height: 220px;
+    object-fit: cover;
+}          
+
+.container .row .col-md-4 img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    filter: brightness(1.1);
 }
 
+/* Contact */
+.main {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    padding: 30px;
+}
+
+.office {
+    flex: 6;
+    min-width: 0;
+}
+
+.contacts {
+    flex: 4;
+    min-width: 0;
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(240, 237, 237);
+    color: rgb(51, 49, 49);
+    text-align: center;
+}
